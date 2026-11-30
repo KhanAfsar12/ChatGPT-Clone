@@ -88,4 +88,4 @@ jobs:
 
       - name: Clean unused Docker images
         run: |
-          docekr image prune -f
+          docker image prune -f
